@@ -11,6 +11,5 @@
     <h2>My Hobbies</h2>
     <p>I like robots, coding, and games.</p>
 
-    <a href="https://www.youtube.com">Visit YouTube</a>
   </body>
 </html>
